@@ -1,5 +1,5 @@
 
-#🌿Maria Flor Canábica — Aplicativo
+# 🌿 Maria Flor Canábica — Aplicativo
 
 Bem-vindo(a) ao repositório do **Maria Flor Canábica App**, uma plataforma voltada à **educação, conscientização e acesso seguro à cannabis medicinal**.  
 O aplicativo foi criado para conectar pacientes, médicos e curiosos sobre o uso terapêutico da planta, de forma moderna, responsiva e intuitiva. 🌱
