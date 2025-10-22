@@ -1,50 +1,90 @@
-# Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+````markdown
+# 🌿 Maria Flor Canábica — Aplicativo
 
-## Get started
+Bem-vindo(a) ao repositório do **Maria Flor Canábica App**, uma plataforma voltada à **educação, conscientização e acesso seguro à cannabis medicinal**.  
+O aplicativo foi criado para conectar pacientes, médicos e curiosos sobre o uso terapêutico da planta, de forma moderna, responsiva e intuitiva. 🌱
 
-1. Install dependencies
+---
+
+## 💡 Objetivo do Projeto
+
+O **Maria Flor App** tem como propósito **informar, educar e orientar** pessoas sobre o uso medicinal da cannabis, apresentando patologias tratáveis, produtos, benefícios e curiosidades sobre o tema.
+
+Com uma interface amigável e acessível, o aplicativo oferece:
+- 📖 **Conteúdos educativos** sobre cannabis medicinal  
+- 🧠 **Informações sobre patologias e tratamentos**  
+- 🛍️ **Produtos disponíveis** (óleos, cosméticos e derivados)  
+- 💬 **Canal de contato e suporte personalizado**  
+
+---
+
+## 🧩 Tecnologias Utilizadas
+
+| Categoria | Tecnologias |
+|------------|--------------|
+| **Framework** | React Native (Expo) |
+| **Linguagem** | JavaScript / TypeScript |
+| **Navegação** | Expo Router |
+| **Ícones** | Lucide React Native |
+| **Estilo** | StyleSheet + Tailwind (NativeWind) |
+| **Gerenciamento de dependências** | npm / yarn |
+| **Plataformas** | Android e iOS |
+
+---
+
+## 🚀 Como Executar o Projeto
+
+1. **Clone o repositório:**
+
+   ```bash
+   git clone https://github.com/GabrielaAkemi/mariaflor-app-frontend.git
+   ```
+
+2. **Entre na pasta:**
+
+   ```bash
+   cd mariaflor-app-frontend
+   ```
+
+3. **Instale as dependências:**
 
    ```bash
    npm install
    ```
 
-2. Start the app
+4. **Inicie o app:**
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+5. **Execute no dispositivo:**
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+   * Baixe o app **Expo Go** (Android/iOS);
+   * Escaneie o QR Code exibido no terminal ou no navegador.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🎨 Identidade Visual
 
-When you're ready, run:
+O design do Maria Flor foi pensado para transmitir:
 
-```bash
-npm run reset-project
-```
+* 🌸 **Leveza e acolhimento**, com tons suaves e naturais
+* 💚 **Confiança e cuidado**, refletindo o valor terapêutico da cannabis
+* 🌿 **Modernidade**, com tipografia clara e ícones limpos
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 👩‍💻 Equipe
 
-To learn more about developing your project with Expo, look at the following resources:
+* **Desenvolvido por:** [Gabriela Akemi](https://github.com/GabrielaAkemi)
+* **Projeto Institucional:** Maria Flor Canábica
+* **Categoria:** Aplicativo Educacional e Informativo
+* **Ano:** 2025
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+> *“Cuidar com conhecimento é florescer com saúde.”* 🌸
+> — **Maria Flor Canábica**
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
